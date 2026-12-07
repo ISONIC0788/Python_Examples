@@ -1,0 +1,10 @@
+x= "hello worlds"
+x= 50 #number
+x= 60.5  #float
+x=3j  #complex 
+x=["geeks", "for" , "geeks"] # list 
+x=("geeks" , "for", "geeks") #tuple
+x={"name":"suraje", "age":24 } #dict
+x={"geeks" , "for" , "geeks"} #set 
+x= true #bool
+x=b"Geeks" #binary 
