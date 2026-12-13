@@ -1,0 +1,7 @@
+1 .List: is collection which is ordered and changeable allow duplicate member
+
+2 .Tuple:is collection which is ordered and unchangeable allows duplicat member 
+
+3 .Set: is collection which is unorderred and unchangleable and unindexed. No duplicate members 
+
+4 .dictionary : is collection which is ordered and changeable . no duplicate member
